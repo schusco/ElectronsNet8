@@ -104,6 +104,5 @@ namespace Electrons.Net8.Models
 
         private const int displayTotal = 15;
 
-
     }
 }
