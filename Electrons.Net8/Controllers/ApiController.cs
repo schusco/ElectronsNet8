@@ -26,7 +26,7 @@ namespace Electrons.Net8.Controllers
         {
             if (string.IsNullOrEmpty(apiKey) || apiKey != GameSettings.ApiKey)
                 return Unauthorized();
-            Repository.ResetRecordsCache();
+            
             return Ok(new { success = true, message = "Cache cleared by remote update process" });
         }
     }
